@@ -1,0 +1,16 @@
+section,key,value,description,qty,unit,unit_price,discount_percent
+meta,issue_date,2027-01-02,,,,,
+meta,due_date,09/01/2027,,,,,
+meta,discount,10000,,,,,
+meta,tax_percent,0,,,,,
+meta,shipping,15000,,,,,
+seller,name,Alfin Digital Studio,,,,,
+seller,address,"Gresik, Jawa Timur",,,,,
+client,name,Bapak Doni,,,,,
+client,company,Bengkel Doni Motor,,,,,
+payment,bank,Bank Contoh,,,,,
+payment,account,1234567890,,,,,
+payment,holder,Alfin Nafiis Nasrullah,,,,,
+item,,,Servis laptop + instal ulang,2,unit,"Rp 150.000",
+item,,,Kabel HDMI 2 meter,1,pcs,45000,
+item,,,Paket editing video pendek,4,video,50000,5

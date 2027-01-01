@@ -1,0 +1,33 @@
+{
+  "issue_date": "2027-01-01",
+  "due_days": 7,
+  "seller": {
+    "name": "Alfin Digital Studio",
+    "address": "Gresik, Jawa Timur",
+    "email": "halo@example.com",
+    "website": "katalog-digital.apps.grok.bot"
+  },
+  "client": {
+    "name": "Ibu Rina",
+    "company": "Toko Kue Bu Rina",
+    "address": "Jl. Contoh No. 12, Surabaya",
+    "phone": "0812-0000-0000"
+  },
+  "items": [
+    {"description": "Perbaikan tombol WhatsApp & tautan rusak website", "qty": 1, "unit": "paket", "unit_price": 75000},
+    {"description": "Desain banner promo media sosial", "qty": 3, "unit": "pcs", "unit_price": 25000, "discount_percent": 10},
+    {"description": "Input & rapikan data produk (per 100 baris)", "qty": 2, "unit": "paket", "unit_price": "Rp 50.000"}
+  ],
+  "discount_percent": 5,
+  "tax_percent": 11,
+  "notes": "Revisi minor gratis 1x dalam 7 hari setelah penyerahan.",
+  "payment": {
+    "banks": [
+      {"bank": "Bank Contoh", "account": "1234567890", "holder": "Alfin Nafiis Nasrullah"}
+    ],
+    "ewallets": [
+      {"provider": "GoPay", "number": "08xx-xxxx-xxxx", "holder": "Alfin Nafiis Nasrullah"}
+    ],
+    "note": "Mohon cantumkan nomor invoice pada berita transfer."
+  }
+}
