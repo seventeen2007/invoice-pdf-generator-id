@@ -1,0 +1,59 @@
+{
+  "invoice_number": "INV-20270102-001",
+  "issue_date": "2027-01-02",
+  "due_date": "2027-01-09",
+  "seller": {
+    "name": "Alfin Digital Studio",
+    "address": "Gresik, Jawa Timur"
+  },
+  "client": {
+    "name": "Bapak Doni",
+    "company": "Bengkel Doni Motor"
+  },
+  "payment": {
+    "bank": "Bank Contoh",
+    "account": "1234567890",
+    "holder": "Alfin Nafiis Nasrullah"
+  },
+  "subtotal": 535000,
+  "discount": 10000,
+  "discount_percent": "0",
+  "tax_percent": "0",
+  "tax": 0,
+  "shipping": 15000,
+  "grand_total": 540000,
+  "amount_paid": 0,
+  "balance_due": 540000,
+  "notes": "",
+  "status": "",
+  "currency_words": "Lima ratus empat puluh ribu rupiah",
+  "items": [
+    {
+      "no": 1,
+      "description": "Servis laptop + instal ulang",
+      "qty": "2",
+      "unit": "unit",
+      "unit_price": 150000,
+      "discount": 0,
+      "total": 300000
+    },
+    {
+      "no": 2,
+      "description": "Kabel HDMI 2 meter",
+      "qty": "1",
+      "unit": "pcs",
+      "unit_price": 45000,
+      "discount": 0,
+      "total": 45000
+    },
+    {
+      "no": 3,
+      "description": "Paket editing video pendek",
+      "qty": "4",
+      "unit": "video",
+      "unit_price": 50000,
+      "discount": 10000,
+      "total": 190000
+    }
+  ]
+}
